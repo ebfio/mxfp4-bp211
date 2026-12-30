@@ -111,7 +111,7 @@ If you use **MXFP4-BP211** in your research or inference stack, please cite:
 
 ## Acknowledgments
 
-`MXFP4-BP211` operates strictly at the weight-layout and register-unpack layer and composes cleanly beneath higher-level unified-memory MoE serving runtimes. We thank **`chronarion` (Gradient Dissent)** for pioneering orthogonal runtime innovations—coordination-free deterministic SMR expert caching, AttnRes block-boundary cold-expert deferral, and `LOCK↔HOME` multi-station failover—and the **NVIDIA HyperFlare**, **TensorRT-LLM**, and **FlashInfer** teams for `SM103`/`SM120` FP4, `csf_tma_v2`, and persistent mover foundations.
+`MXFP4-BP211` operates strictly at the weight-layout and register-unpack layer and composes cleanly beneath higher-level unified-memory MoE serving runtimes. We thank [**`chronarion`**](https://github.com/chronarion) (Gradient Dissent, [`derpk31duo`](https://github.com/chronarion/derpk31duo)) for pioneering orthogonal runtime innovations—coordination-free deterministic SMR expert caching, AttnRes block-boundary cold-expert deferral, and `LOCK↔HOME` multi-station failover—and the **NVIDIA HyperFlare**, **TensorRT-LLM**, and **FlashInfer** teams for `SM103`/`SM120` FP4, `csf_tma_v2`, and persistent mover foundations.
 
 ## License
 
