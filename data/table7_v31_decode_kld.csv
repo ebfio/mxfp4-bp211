@@ -1,0 +1,7 @@
+kld_metric,n_tokens,v30a_flat,bp211_high_mean,bp211_high_std,bp211_high_median,bp211_bal_mean,bp211_bal_std,bp211_bal_median,bp211_fast_mean,bp211_fast_std,bp211_fast_median,notes
+Method A Decode KLD,378,"0.02821 +- 0.06533",0.02093,0.05299,0.0014,0.02250,0.04795,0.0015,0.02926,0.10294,0.0007,"cached=0, defer_mode=0.0"
+Method A Code / Math KLD,378,,"0.00495 / 0.00438",,,"0.00460 / 0.00366",,,"0.00771 / 0.00403",,,"Per-domain Method A breakdown"
+Method B T=1 KLD (v3.1 Grace BP211),120,"0.00585 +- 0.01017 (n=116)",0.00805,0.01843,0.0018,0.01058,0.01706,0.0017,0.02429,0.05767,0.0031,"v3.1 RTX tier static 3-bit p3-trick-vm"
+Method B T=1 KLD (v3.2 Grace+RTX BP211),120,"0.00585 +- 0.01017 (n=116)",0.00510,0.00768,,,,,,,,"Extending BP211 0-ULP recovery across RTX tier (98.33% top-1)"
+Top-1 Agreement Method A (%),378,94.71,94.97,,,93.39,,,94.71,,,"Mixed fast+high: 100% high parity hardware-verified"
+Top-1 Agreement Method B (%),120,"98.28 (n=116)",95.83,,,96.67,,,94.17,,,"v3.2 Grace+RTX BP211 high: 98.33%"

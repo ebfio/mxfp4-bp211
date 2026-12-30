@@ -1,0 +1,8 @@
+cell,metric_unit,n_samples,v30a_flat,bp211_high_mean,bp211_high_std,bp211_high_aux,bp211_bal_mean,bp211_bal_std,bp211_bal_aux,bp211_fast_mean,bp211_fast_std,bp211_fast_aux,notes
+Cold Prose C=1 Decode,tok/s,3,61.6,66.89,3.74,"E2E 58.03, pk 71.2",60.96,8.80,"E2E 55.95, pk 68.4",59.81,3.84,"E2E 56.19, pk 64.1","defer_mode=0.0; un-fused Path 2c launch + spec yield explained in Sec 6"
+Cold Prose C=1 Cold TTFT,ms,3,,1172.0,83.7,"1.00x",759.0,13.1,"1.54x",565.1,14.7,"2.07x","defer_mode=0.0, cached=0"
+Cold Prose C=2 Decode,tok/s,3,,99.74,18.16,"E2E 79.86",120.07,3.39,"E2E 93.66",118.05,14.26,"E2E 97.12","fast ran defer_mode=1.0 (verified v3.1 graph no-op)"
+Cold Prose C=4 Decode,tok/s,3,,160.87,7.17,"E2E 124.13",153.01,11.25,"E2E 119.22",181.40,22.99,"E2E 131.99","fast ran defer_mode=1.0 (verified v3.1 graph no-op)"
+Cold Prose C=8 Decode,tok/s,3,245.7,237.48,16.17,"E2E 161.65",231.07,9.32,"E2E 172.35",239.99,6.28,"E2E 178.10, pk 247.2","defer_mode=0.0, cached=0"
+Cold Prose C=8 Cold TTFT,ms,3,,3785.3,142.1,"1.00x",3214.1,7.7,"1.18x",2296.7,9.8,"1.65x","defer_mode=0.0, cached=0"
+10-Problem Solo Eval,tok/s,10,"10/10, 122.9 dec",122.52,18.90,"10/10, E2E 88.65, pk 165.68",121.24,15.09,"10/10, E2E 92.09, pk 159.28",127.70,20.04,"10/10, E2E 102.93, pk 175.24","0 loops/leaks across all 3 modes"

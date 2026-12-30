@@ -1,0 +1,7 @@
+workload,mode,bpw,n_samples,wire_cap_x,latency_median_ms,latency_std_ms,per_expert_us,eff_c2c_bw_gbs,speedup_vs_high_x,cap_efficiency_pct
+Prefill (64-exp slice),high,4.0377,20,1.00,4.122,0.010,64.4,258.85,1.00,100.0
+Prefill (64-exp slice),balanced,3.0377,20,1.33,3.541,0.010,55.3,,1.16,87.2
+Prefill (64-exp slice),fast,2.0377,20,1.98,2.122,0.008,33.2,253.78,1.94,98.0
+Decode (4-exp compaction),high,4.0377,20,1.00,0.2507,0.0022,62.7,266.04,1.00,100.0
+Decode (4-exp compaction),balanced,3.0377,20,1.33,0.2129,0.0029,53.2,,1.18,88.7
+Decode (4-exp compaction),fast,2.0377,20,1.98,0.1367,0.0025,34.2,246.18,1.83,92.4

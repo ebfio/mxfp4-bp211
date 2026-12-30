@@ -1,0 +1,5 @@
+prompt_length,approx_tokens,n_samples,v30a_flat_peak_toks,bp211_high_mean_toks,bp211_high_std_toks,bp211_high_peak_toks,bp211_bal_mean_toks,bp211_bal_std_toks,bp211_bal_peak_toks,bp211_bal_delta_vs_high_pct,bp211_fast_mean_toks,bp211_fast_std_toks,bp211_fast_peak_toks,bp211_fast_delta_vs_high_pct,fast_solo_all
+Cold 4K Prefill,5300,3,,2837,113,2906,3076,122,3217,8.4,2634,863,3629,-7.2,true
+Cold 32K Prefill,35000,3,,4141,85,4213,4336,60,4394,4.7,4842,84,4936,16.9,true
+Cold 64K Prefill,70000,3,4917,2747,717,3460,4530,133,4661,64.9,4973,38,5017,81.0,true
+Cold 128K Prefill,139000,3,,2864,522,3467,3974,843,4745,38.8,3647,548,3988,27.3,false

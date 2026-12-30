@@ -1,0 +1,7 @@
+representation_mode,bytes_per_expert,bpw,wire_cap_x,delta_bytes_pct,alpha_vm,cos_sim_mean,cos_sim_std,rel_l2_mean,rel_l2_std,zero_ulp_4b,fp4_tc_compat,notes
+BP211 high (q>=0.75),16670848,4.0377,1.00,0.0,1.000,1.000000,0.000000,0.000000,0.000000,Yes,Yes,"n=16 Kimi-K3.1-Pro experts (48 matrices L1/L24/L47/L87)"
+BP211 balanced (0.25<=q<0.75),12542080,3.0377,1.33,-24.8,0.803,0.976738,0.001022,0.215648,0.004551,Yes,Yes,"7.3% lower relative L2 error vs standalone p3-trick-vm"
+Standalone p3-trick-vm (ref),12540576,3.0374,1.33,-24.8,1.1616,0.972947,,0.232577,,No,Yes,"n=8 L1 experts (24 matrices); static lossy baseline"
+BP211 fast (q<0.25),8413312,2.0377,1.98,-49.5,0.728,0.927544,0.003776,0.380555,0.009511,Yes,Yes,"n=16 experts (48 matrices); retains 0-ULP 4-bit recovery"
+Standalone p2_05_20_reopt (ref),8413312,2.04,1.98,-49.5,re-opt,0.935309,,,,No,,"Unconstrained re-optimized 2-bit; destroys 4-bit recovery"
+Ablation: fast + per-row FP16,8413312,2.04,1.98,-49.5,per-row,0.9288,,,,Yes,No,"+0.0013 cos but breaks native FP4 Tensor Core execution"

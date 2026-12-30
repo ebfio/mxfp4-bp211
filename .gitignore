@@ -1,0 +1,19 @@
+# Build artifacts
+*.o
+*.so
+*.a
+*.ptx
+*.cubin
+kernels/bench_bp211
+kernels/host_unit_test
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# OS / Editor
+.DS_Store
+*.swp
+*~

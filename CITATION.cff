@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use MXFP4-BP211 in your research or serving stack, please cite the paper below."
+title: "MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs"
+type: software
+authors:
+  - family-names: Fonseca
+    given-names: Eduardo
+    email: eduardo@aboardai.com
+    affiliation: "Aboard AI, Inc."
+    orcid: "https://orcid.org/0009-0001-7760-3278"
+repository-code: "https://github.com/ebfio/mxfp4-bp211"
+doi: "10.5281/zenodo.25770057"
+url: "https://doi.org/10.5281/zenodo.25770057"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25770057"
+    description: "Concept DOI (always resolves to the latest Zenodo preprint version)"
+  - type: doi
+    value: "10.5281/zenodo.25773496"
+    description: "Zenodo v2 preprint record"
+license: Apache-2.0
+date-released: "2026-12-30"
+keywords:
+  - MXFP4
+  - E2M1
+  - Blackwell
+  - SM103
+  - SM120
+  - Mixture-of-Experts
+  - Progressive Quantization
+  - Bit-Plane Decomposition
+  - Unified Memory
+  - SWAR
+preferred-citation:
+  type: article
+  title: "MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs"
+  authors:
+    - family-names: Fonseca
+      given-names: Eduardo
+      email: eduardo@aboardai.com
+      affiliation: "Aboard AI, Inc."
+      orcid: "https://orcid.org/0009-0001-7760-3278"
+  year: 2026
+  doi: "10.5281/zenodo.25770057"
+  url: "https://doi.org/10.5281/zenodo.25770057"

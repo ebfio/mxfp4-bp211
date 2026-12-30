@@ -1,0 +1,7 @@
+workload,mode,bpw,n_samples,wire_cap_x,latency_median_ms,latency_std_ms,per_expert_us,pcie_bw_gbs,speedup_vs_high_x,cap_efficiency_pct
+Prefill (64-exp slice),high,4.0377,20,1.000,20.163,0.041,315.1,52.92,1.000,100.0
+Prefill (64-exp slice),balanced,3.0377,20,1.329,15.173,0.040,237.1,52.90,1.329,100.0
+Prefill (64-exp slice),fast,2.0377,20,1.981,10.190,0.030,159.2,52.84,1.979,99.9
+Cold Decode (4-exp burst),high,4.0377,20,1.000,1.263,0.004,315.6,52.82,1.000,100.0
+Cold Decode (4-exp burst),balanced,3.0377,20,1.329,0.951,0.003,237.7,52.76,1.328,99.9
+Cold Decode (4-exp burst),fast,2.0377,20,1.981,0.639,0.003,159.8,52.65,1.975,99.7
