@@ -1,5 +1,6 @@
 # MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.50342-b31b1b.svg)](https://arxiv.org/abs/2612.50342)
 [![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25770057-blue.svg)](https://doi.org/10.5281/zenodo.25770057)
 [![Zenodo v2](https://img.shields.io/badge/Preprint_v2-10.5281%2Fzenodo.25773496-informational.svg)](https://doi.org/10.5281/zenodo.25773496)
 [![License](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
@@ -90,7 +91,7 @@ make -C kernels ARCH=sm_120a run         # or ARCH=sm_103a run
 | [`python/pack_bp211.py`](python/pack_bp211.py) | Standalone NumPy `MXFP4` quantizer/dequantizer, bit-plane packer/unpacker, Frobenius `alpha_vm` solver, and `--self-test`. |
 | [`data/`](data/) | Machine-readable CSV datasets reproducing all 7 tables from the paper (`table1_real_weight_accuracy.csv` through `table7_v31_decode_kld.csv`). |
 | [`assets/`](assets/) | Publication figures (`fig1`–`fig5`). |
-| [`CITATION.cff`](CITATION.cff) | Standard citation metadata (ORCID & Zenodo DOI). |
+| [`CITATION.cff`](CITATION.cff) | Standard citation metadata (ORCID, arXiv ID, & Zenodo DOI). |
 
 ---
 
@@ -100,12 +101,15 @@ If you use **MXFP4-BP211** in your research or inference stack, please cite:
 
 ```bibtex
 @article{fonseca2026mxfp4bp211,
-  title   = {{MXFP4-BP211}: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs},
-  author  = {Fonseca, Eduardo},
-  year    = {2026},
-  doi     = {10.5281/zenodo.25770057},
-  url     = {https://doi.org/10.5281/zenodo.25770057},
-  note    = {Aboard AI, Inc.; Concept DOI (latest version; v2: 10.5281/zenodo.25773496); code at \url{https://github.com/ebfio/mxfp4-bp211}}
+  title         = {{MXFP4-BP211}: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs},
+  author        = {Fonseca, Eduardo},
+  year          = {2026},
+  eprint        = {2612.50342},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2612.50342},
+  url           = {https://arxiv.org/abs/2612.50342},
+  note          = {Aboard AI, Inc.; Zenodo Concept DOI: 10.5281/zenodo.25770057; code at \url{https://github.com/ebfio/mxfp4-bp211}}
 }
 ```
 

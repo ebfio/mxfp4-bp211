@@ -9,9 +9,15 @@ authors:
     affiliation: "Aboard AI, Inc."
     orcid: "https://orcid.org/0009-0001-7760-3278"
 repository-code: "https://github.com/ebfio/mxfp4-bp211"
-doi: "10.5281/zenodo.25770057"
-url: "https://doi.org/10.5281/zenodo.25770057"
+doi: "10.48550/arXiv.2612.50342"
+url: "https://arxiv.org/abs/2612.50342"
 identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2612.50342"
+    description: "arXiv preprint (cs.LG, cs.AR, cs.DC)"
+  - type: url
+    value: "https://arxiv.org/abs/2612.50342"
+    description: "arXiv abstract page"
   - type: doi
     value: "10.5281/zenodo.25770057"
     description: "Concept DOI (always resolves to the latest Zenodo preprint version)"
@@ -41,5 +47,12 @@ preferred-citation:
       affiliation: "Aboard AI, Inc."
       orcid: "https://orcid.org/0009-0001-7760-3278"
   year: 2026
-  doi: "10.5281/zenodo.25770057"
-  url: "https://doi.org/10.5281/zenodo.25770057"
+  doi: "10.48550/arXiv.2612.50342"
+  url: "https://arxiv.org/abs/2612.50342"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2612.50342"
+      description: "arXiv:2612.50342"
+    - type: doi
+      value: "10.5281/zenodo.25770057"
+      description: "Zenodo Concept DOI"
